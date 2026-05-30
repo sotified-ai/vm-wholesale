@@ -1,0 +1,35 @@
+# Ignore everything by default
+/*
+
+# Allow gitignore itself
+!.gitignore
+
+# Allow the database dump
+!database.sql
+
+# Allow wp-content directory structure
+!wp-content/
+wp-content/*
+
+# Allow themes directory and our specific active/parent themes
+!wp-content/themes/
+wp-content/themes/*
+!wp-content/themes/awesome-shop/
+!wp-content/themes/best-shop/
+
+# Allow plugins directory and all plugin contents
+!wp-content/plugins/
+wp-content/plugins/*
+!wp-content/plugins/**
+
+# Ignore backup, storage, and cache folders within plugins/themes
+wp-content/plugins/all-in-one-wp-migration/storage/
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+*.log
+*.wpress
+*.tmp
+*.bak
+*.zip
+*.tar.gz
